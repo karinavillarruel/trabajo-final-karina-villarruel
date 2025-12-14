@@ -27,6 +27,7 @@
         <h1 class="banner">celulares wibes </h1>
         <h2> Todo lo que necesitas para tu celu lo encontras acá</h2>
         <img src="img/logo.jpg" alt= "logo" width="50">
+        🛒 Carrito (<span id="contador-carrito">0</span>)
         
     </header>
 
@@ -34,11 +35,11 @@
     <nav>
         <!--aca estamos adentro del nav -->
         <ul>
-            <li><a href="#"inicio>inicio</a></li>
+            <li><a href="#">inicio</a></li>
             <li><a href="./reseñas.html" target="_blank">Reseñas</a></li>
-            <li><a href="./servicios.html" target="_blank">servicios </a></li>
+            <li><a href="./productos.html" target="_blank">productos </a></li>
             <li><a href="./contacto.html" target="_blank">contacto </a></li>
-
+            <li><a href="./carrito.html" target="_blank">carrito </a></li>
 
         </ul>
     </nav>
@@ -48,7 +49,7 @@
        <section>
         <!--texto e imagen  -->
             <p class="text-color">Conoce toda la línea de productos que te ofecemos para tu celular  los mejores accesoriosy los mas originales. 
-            no dudes en visitarnos <strong> casa de celulares Wibes</strong>todo lo que necesitas esta wibes</em> </p>
+            no dudes en visitarnos <strong> casa de celulares Wibes</strong>todo lo que necesitas esta wibes</p>
         
             <!-- imagen insertada -->
             <img src="./img/fondo.jpg" alt="fondo"width="300">
@@ -81,12 +82,18 @@
             </table>
         </section>
 
-
+        <form id="contactoForm">
+            <input type="text" id="nombre" placeholder="Nombre"></input>
+            <input type="email" id="correo"placeholder="Correo"></input>
+             <textarea id="mensaje" placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button> 
+        </form>
+        <p id="msg"></p>
 
 
     </main>             
          
-<br></br>       
+       
     <footer>
        <div class="social-icons">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -107,5 +114,6 @@
             <!-- aca estamos adentro del footer -->
         <p>@2025 todos los derechos reservados </p>
     </footer>
+    <script src="./js/script.js"></script>
 </body>
 </html>

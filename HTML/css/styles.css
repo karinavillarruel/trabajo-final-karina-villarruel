@@ -78,7 +78,7 @@ nav a:hover {
 
 /* Estilo general de cada card */
 .product {
-    background: #775a5aee;
+    background: #ecbe61ee;
     width: 260px;
     padding: 15px;
     border-radius: 12px;
@@ -107,7 +107,7 @@ nav a:hover {
     margin-top: 5px;
     text-decoration: none;
     background-color: #0077b6;
-    color: rgb(206, 96, 96);
+    color: rgb(235, 228, 228);
     border-radius: 6px;
     transition: 0.3s;
 }
@@ -174,4 +174,42 @@ footer nav ul {
 
 .card h3 {
     font-size: 20px;
+}
+form{
+    widht:100%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;}
+    
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+
+form button{
+    padding: 10px;
+    background-color: lavender;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #c1d4e6;
+}
+
+.item-carrito {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  margin-right: 5px;
+  cursor: pointer;
 }

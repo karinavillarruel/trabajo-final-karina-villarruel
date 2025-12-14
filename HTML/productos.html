@@ -3,21 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SERVICIOS</title>
+    <title>Productos</title>
     <link rel="stylesheet" href="./css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
         <header>
-        <h1> NUESTROS SERVICIOS</h1>
-        <p> brindamos la mejor calidad al mas bajo precio </p>
-        <h2>nuestros productos estrella </h2>
+            <h1>PRODUCTOS</h1>
+            <p> brindamos la mejor calidad al mas bajo precio </p>
+            <h2>nuestros productos estrella </h2>
+         <a href="carrito.html">
+            🛒 Carrito (<span id="contador-carrito">0</span>)
+         </a>
+        </header>
 
-    </header>
-
+            <nav>
+                <ul class="user-nav">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                    <li><a href="./register.html">Register</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                    <li><a href="./carrito.html">Carrito</a></li>
+                </ul>
+            </nav>
+    
     <main>
-        <section class="banner"></section>
+        <section class="productos"></section>
 
         <section class="section-products">
             <article class="product">
@@ -26,38 +38,51 @@
                 <p>auriculares inalambricos.</p>
                 <h3>$9.999</h3>
                 <a href="./detalle.html" class="info">Más info</a>
-                <a href="./carrito.html" class="compra">Comprar</a>
+                <button class="btn-carrito" data-id="1" data-title="auricular" data-price="9999">
+                    Agregar al carrito
+                </button>
+
             </article>
             <article class="product">
                 <h2>funda para celular</h2>
                 <img src="./img/producto 2.jfif" alt="producto 2">
                 <p>funda para celulares diferentes modelos y tamaños .</p>
-                <h3>$9.999</h3>
+                <h3>9.999</h3>
                 <a href="./detalle.html" class="info">Más info</a>
-                <a href="./carrito.html" class="compra">Comprar</a>
+                <button class="btn-carrito" data-id="2" data-title="Funda para celular" data-price="7999">
+                  Agregar al carrito
+                </button>
+
             </article>
             <article class="product">
                 <h2>Producto 3</h2>
                 <img src="./img/producto 3.jfif" alt="producto 3">
                 <p>Aro de luz para celulares, para poder filmar sin problemas.</p>
-                <h3>$9.999</h3>
+                <h3>9.999</h3>
                 <a href="./detalle.html" class="info">Más info</a>
-                <a href="./carrito.html" class="compra">Comprar</a>
+                <button class="btn-carrito" data-id="3" data-title="Aro de luz" data-price="12999">
+                 Agregar al carrito
+                </button>
+
             </article>
             <article class="product">
                 <h2>Producto 4</h2>
                 <img src="./img/producto 4.jfif" alt="producto 4">
                 <p>soporte para celular.</p>
-                <h3>$9.999</h3>
+                <h3>9.999</h3>
                 <a href="./detalle.html" class="info">Más info</a>
-                <a href="./carrito.html" class="compra">Comprar</a>
+                <button class="btn-carrito" data-id="4" data-title="soporte para celular" data-price="8999">
+                Agregar al carrito
+                </button>
+ 
+
             </article>
         </section>
         
 
         <section class="section-comments">
             <div class="comment">
-                <h4>fernanda</h4>
+                <h4>Fernanda</h4>
                 <p>muy satisfecha tiene buena relacion precio y calidad</p>
                 <h5>Fecha: 01/01/2025</h5>
             </div>
@@ -76,17 +101,11 @@
 
 
     <footer>
-        <img src="./img/logo.png" alt="logo">
+        <img src="./img/logo.jpg" alt="logo">
         <p>&copy; 2025 Todos los derechos reservados</p>
-        <nav>
-            <ul class="user-nav">
-                <li><a href="#">Home</a></li>
-                <li><a href="./login.html">Login</a></li>
-                <li><a href="./register.html">Register</a></li>
-                <li><a href="./contacto.html">Contacto</a></li>
-                <li><a href="./carrito.html">Carrito</a></li>
-            </ul>
-        </nav>
+       
     </footer>
-    
+
+    <script src="./js/script.js"></script>
+
 </body>

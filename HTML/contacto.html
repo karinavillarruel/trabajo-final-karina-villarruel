@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CONTACTO</title>
+    
     <link rel="stylesheet" href="./css/styles.css">
+    <title>CONTACTO</title>
 </head>
 <body>
   <!--encabezado-->
@@ -30,29 +31,32 @@
 
     <section class="grid-example">
       <div class="card">
-        <h3>Card 1</h3>
-        <p>contenido card 1 </p>
+        <h3>Silvia</h3>
+        <p>Me pasrias una lista de precios..</p>
 
       </div>
 
       <div class="card">
-        <h3>Card 2</h3>
-        <p>contenido card 2</p>
+        <h3>Maria Jose</h3>
+        <p>Me gustaria recibir mas informacion</p>
 
       </div>
 
       <div class="card">
-        <h3>Card 3</h3>
-        <p>contenido card 3</p>
+        <h3>Marcos</h3>
+        <p>tienen envios a provincia?</p>
       </div>
     </section>
-  <!--FORMULARIO FORMSPREE-->
+    <!--FORMULARIO FORMSPREE-->
       
-    
+    <form id="contactoForm">
+    <!-- campos del formulario -->
+    </form>
+
     <section aria-labelledby="formspree-titulo" id="contacto">
       <h2 id="formspree-titulo">Formulario de Contacto</h2>
-      
-      <form action="https://formspree.io/f/mzzypvlr"method="POST">
+      <form id="formContacto"action="https://formspree.io/f/mzzypvlr"method="POST">
+
         <label for="nombre2"> Tu nombre:</label>
         <input id="nombre2" type="text" name="nombre" placeholder="nombre"required>
         
@@ -62,10 +66,11 @@
           <textarea id="mensaje2" name="mensaje" placeholder="deja tu mensaje..."required></textarea>
         
             <button type="submit">Send</button>
+            <p id="mensajeFormulario"></p>
       </form>
 
     </section>
   </main>  
-    
+    <script src="./js/script.js"></script>
 </body>
 </html>
